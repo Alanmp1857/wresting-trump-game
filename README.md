@@ -1,59 +1,49 @@
-# WweTrumpCard
+# WWE Ultimate Top Trumps
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.5.
+A complete Angular card-battle game for WWE superstars across the Golden Era, Attitude Era,
+Ruthless Aggression Era, PG Era, 2005–2018 Collection, Legends and Modern WWE.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Classic, random, legends, era and championship battle modes
+- Equal-deck shuffling, tie pots, AI stat selection and persistent match history
+- Searchable and sortable superstar collection with era and rarity filters
+- Wrestler detail previews, source links and explicit estimate labels
+- 162 live photo links sourced from Wikimedia/Wikipedia or official WWE profile pages
+- The battle header shows current round wins for the player and AI
+- Responsive WWE-inspired arena and collectible card designs
+- Settings for player name, AI difficulty, sound and reduced motion
 
-```bash
-ng serve
-```
+## Project structure
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- `src/app/data/wrestlers.ts` - typed wrestler database and validation report
+- `src/app/data/wrestler-media.json` - sourced wrestler photo and profile metadata
+- `src/app/game/game.logic.ts` - deck, comparison and AI mechanics
+- `src/app/app.ts` - application state and battle flow
+- `src/app/app.html` - home, battle, collection and supporting screens
+- `src/app/app.css` - premium responsive presentation
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Install
 
 ```bash
-ng build
+npm install
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Development
 
 ```bash
-ng test
+npm start
 ```
 
-## Running end-to-end tests
+Open `http://localhost:4200`.
 
-For end-to-end (e2e) testing, run:
+## Validation
 
 ```bash
-ng e2e
+npm test -- --watch=false
+npm run build
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Displayed height, weight, chest, biceps and match-count values are explicitly marked as
+approximate gameplay estimates, not verified historical measurements or WWE-only records. Ranks are card-game values. Photo and
+profile links appear on the wrestler detail view.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>WWE Ultimate Top Trumps</title>
+  <rect width="64" height="64" rx="14" fill="#090909"/>
+  <path d="M32 4 55 13v17c0 13-8.7 23.3-23 30C17.7 53.3 9 43 9 30V13L32 4Z"
+        fill="#151618" stroke="#ed1c24" stroke-width="3"/>
+  <path d="M15 19h7l3 16 6-12h3l6 12 3-16h7l-6 29h-6l-5-12-5 12h-6L15 19Z"
+        fill="#dcb54a" stroke="#f7f7f7" stroke-linejoin="round" stroke-width="1"/>
+</svg>
