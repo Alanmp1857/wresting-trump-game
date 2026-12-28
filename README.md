@@ -14,6 +14,13 @@ Ruthless Aggression Era, PG Era, 2005–2018 Collection, Legends and Modern WWE.
 - Responsive WWE-inspired arena and collectible card designs
 - Settings for player name, AI difficulty, sound and reduced motion
 
+<img width="1886" height="902" alt="image" src="https://github.com/user-attachments/assets/b6bd22af-92fa-40a9-9738-b9d67c7d484e" />
+
+<img width="1877" height="915" alt="image" src="https://github.com/user-attachments/assets/7a4940af-330e-4020-b857-7b1e6904cea2" />
+
+<img width="1882" height="901" alt="image" src="https://github.com/user-attachments/assets/c8b2384d-ad9a-4643-8192-536d841c3d3f" />
+
+
 ## Project structure
 
 - `src/app/data/wrestlers.ts` - typed wrestler database and validation report
